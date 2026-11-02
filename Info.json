@@ -4,7 +4,7 @@
   "version": "0.6.0",
   "ghRepo": "RedShadow0111/iina-cast",
   "ghVersion": 2,
-  "author": { "name": "RedShadow0111" },
+  "author": { "name": "RedShadow0111", "email": "redshadow_play@icloud.com" },
   "description": "Send the current file to a TV. A real Apple TV uses AirPlay, a Chromecast uses Google Cast, and other televisions use DLNA. Video stays at the original quality. Subtitles follow the ones selected in IINA.",
   "entry": "main.js",
   "permissions": ["file-system", "show-osd"],

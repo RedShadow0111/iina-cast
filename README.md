@@ -16,6 +16,8 @@ IINA → Settings → Plugins → Install → RedShadow0111/iina-cast
 
 macOS 12+ · Apple TV, Chromecast, or a DLNA television · MIT · everything bundled, nothing downloads at runtime
 
+Author: RedShadow0111 — redshadow_play@icloud.com
+
 - **The picture is the file.** Remux-first, so in the normal case the TV plays the
   original bitstream bit-for-bit. Only unusual codecs get re-encoded, through VideoToolbox.
 - **IINA is the remote, both ways.** Play, pause and seek in IINA drive the Apple TV;
